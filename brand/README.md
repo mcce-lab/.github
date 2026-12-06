@@ -28,5 +28,5 @@ Every project in the organization has an icon from one family. Every member keep
 ## Files
 
 - `org-icon.svg`: the organization's icon.
-- `org-avatar.png`: 512 px on a full cream square, for the organization's avatar.
+- `org-avatar.png`: 512 px, for the organization's avatar. It drops the tile and its outline: the mark sits on a full cream square, and GitHub rounds the corners.
 - `social-preview.png`: 1280 × 640, a card for sharing the organization.
