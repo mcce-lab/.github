@@ -1,0 +1,53 @@
+name: Bug report
+description: Report something that is broken or not working as expected
+title: "[Bug]: "
+labels: [ "bug" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the existing issues first. For a security problem, follow the [security policy](https://github.com/mcce-lab/.github/blob/main/SECURITY.md) instead of opening an issue. Remove personal information, credentials, and private files from anything you paste.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, commit, or date you used.
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, browser, or other tools involved.
+      placeholder: e.g. Windows 11, Word 365, Chrome 142
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Logs or screenshots
+      description: Error messages, logs, or screenshots that help.
+    validations:
+      required: false

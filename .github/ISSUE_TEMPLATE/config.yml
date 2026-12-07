@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Send course material for the MCCE index
+    url: https://github.com/mcce-lab/mcce/issues/new?template=send_material.yml
+    about: Exams, notes, slides, or recordings go to the mcce repository.
+  - name: Report a security vulnerability privately
+    url: https://github.com/mcce-lab/.github/blob/main/SECURITY.md
+    about: Follow the security policy. Do not post vulnerability details in public issues.
+  - name: Report a Code of Conduct concern privately
+    url: https://github.com/mcce-lab/.github/blob/main/CODE_OF_CONDUCT.md
+    about: Use the private reporting contact in the Code of Conduct.
