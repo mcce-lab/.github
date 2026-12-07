@@ -11,11 +11,11 @@
 ## Projects
 
 <p>
-  <a href="https://github.com/mcce-lab/mcce"><img src="assets/project-mcce.svg" alt="mcce, the program's website: course files, past exams, the plan of study, GPA and tuition calculators, and a PDF editor" width="760"></a>
+  <a href="https://github.com/mcce-lab/mcce"><img src="assets/project-mcce.svg" alt="mcce, the program's website: course files, past exams, the plan of study, GPA and tuition calculators, and a PDF editor" width="100%"></a>
   <br>
-  <a href="https://github.com/mcce-lab/agentic-thesis-kit"><img src="assets/project-agentic-thesis-kit.svg" alt="agentic-thesis-kit, a Claude Code plugin: agent skills that take a thesis from the first idea to the finished report in Word" width="760"></a>
+  <a href="https://github.com/mcce-lab/agentic-thesis-kit"><img src="assets/project-agentic-thesis-kit.svg" alt="agentic-thesis-kit, a Claude Code plugin: agent skills that take a thesis from the first idea to the finished report in Word" width="100%"></a>
   <br>
-  <a href="https://github.com/mcce-lab/deck-kit"><img src="assets/project-deck-kit.svg" alt="deck-kit, a repository template: slides as HTML, a synced presenter view, and one file that runs with the network off" width="760"></a>
+  <a href="https://github.com/mcce-lab/deck-kit"><img src="assets/project-deck-kit.svg" alt="deck-kit, a repository template: slides as HTML, a synced presenter view, and one file that runs with the network off" width="100%"></a>
 </p>
 
 The site is live at [mcce.khaledsaeed.tech](https://mcce.khaledsaeed.tech).
