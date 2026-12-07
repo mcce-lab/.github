@@ -1,11 +1,18 @@
 <p align="center">
-  <img src="assets/org-icon.svg" alt="The MCCE icon: an orange square joined to four coloured nodes" width="120" height="120">
+  <img src="assets/org-icon.svg" alt="The MCCE icon: an orange square joined to four coloured nodes" width="144" height="144">
 </p>
 
-<h1 align="center">MCCE</h1>
+<h1 align="center">MCCE Lab</h1>
 
 <p align="center">
   Open source tools built during the M.S. in Computer and Communication Engineering at Lebanese International University.
+</p>
+
+<p align="center">
+  <a href="https://mcce.khaledsaeed.tech"><b>Open the site</b></a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#course-files">Course files</a> ·
+  <a href="#contributing">Contributing</a>
 </p>
 
 ## Projects
@@ -18,23 +25,21 @@
   <a href="https://github.com/mcce-lab/deck-kit"><img src="assets/project-deck-kit.svg" alt="deck-kit, a repository template: slides as HTML, a synced presenter view, and one file that runs with the network off" width="100%"></a>
 </p>
 
-The site is live at [mcce.khaledsaeed.tech](https://mcce.khaledsaeed.tech).
-
 ## Course files
 
 Course files and past exams from every semester of the program, in shared Google Drive folders. The same files are indexed and searchable on [mcce.khaledsaeed.tech](https://mcce.khaledsaeed.tech), and its [links page](https://mcce.khaledsaeed.tech/links) shows each folder's course and file counts.
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV"><img src="assets/drive-y1-fall.svg" alt="Year 1, Fall semester: course files in Google Drive" width="340"></a>
-  <a href="https://drive.google.com/drive/folders/1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2"><img src="assets/drive-y2-fall.svg" alt="Year 2, Fall semester: course files in Google Drive" width="340"></a>
+  <a href="https://drive.google.com/drive/folders/1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV"><img src="assets/drive-y1-fall.svg" alt="Year 1, Fall semester: course files in Google Drive" width="49%"></a>
+  <a href="https://drive.google.com/drive/folders/1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2"><img src="assets/drive-y2-fall.svg" alt="Year 2, Fall semester: course files in Google Drive" width="49%"></a>
   <br>
-  <a href="https://drive.google.com/drive/folders/1w9brDt63Ma-miOLPet9JNru8AnWzpfRI"><img src="assets/drive-y1-spring.svg" alt="Year 1, Spring semester: course files in Google Drive" width="340"></a>
-  <a href="https://drive.google.com/drive/folders/1iqy4XbX8giixG1DqYfJE_iZseyxBIP5b"><img src="assets/drive-y2-spring.svg" alt="Year 2, Spring semester: course files in Google Drive" width="340"></a>
+  <a href="https://drive.google.com/drive/folders/1w9brDt63Ma-miOLPet9JNru8AnWzpfRI"><img src="assets/drive-y1-spring.svg" alt="Year 1, Spring semester: course files in Google Drive" width="49%"></a>
+  <a href="https://drive.google.com/drive/folders/1iqy4XbX8giixG1DqYfJE_iZseyxBIP5b"><img src="assets/drive-y2-spring.svg" alt="Year 2, Spring semester: course files in Google Drive" width="49%"></a>
 </p>
 
 ## Contributing
 
-Every repository is public and open to contributions. Read the repository's own `CONTRIBUTING.md` first, open an issue before a large change, and keep pull requests to one topic.
+Every repository is public and open to contributions. Read the repository's own `CONTRIBUTING.md` first, open an issue before a large change, and keep pull requests to one topic. Everyone taking part follows the [Code of Conduct](https://github.com/mcce-lab/.github/blob/main/CODE_OF_CONDUCT.md), and security issues are reported privately as the [security policy](https://github.com/mcce-lab/.github/blob/main/SECURITY.md) describes.
 
 ## Note
 
