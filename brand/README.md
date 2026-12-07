@@ -25,6 +25,9 @@ Every project in the organization has an icon from one family. Every member keep
 4. Check it at 16 and 32 pixels next to the other members. The hub's outline is what tells them apart at that size, so pick a shape whose outline differs from the others.
 5. Add a row to the table above and to the brand README in each repository.
 6. Open the new repository's README with the header below.
+7. Add a card to the organization profile: copy one of `profile/assets/project-*.svg` and change the
+   nested icon, the accent colour (the corner mark's), the tag, the name, and the two lines of text.
+   Keep each line short enough to fit, since SVG text does not wrap.
 
 ## README header
 
