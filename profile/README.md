@@ -10,11 +10,15 @@
 
 ## Projects
 
-| | Project | What it is |
-|---|---|---|
-| <img src="assets/mcce-icon.svg" alt="" width="48" height="48"> | [mcce](https://github.com/mcce-lab/mcce) | The program's site: course files and past exams by semester, the plan of study, GPA and tuition calculators, and a PDF editor. Live at [mcce.khaledsaeed.tech](https://mcce.khaledsaeed.tech). |
-| <img src="assets/agentic-thesis-kit-icon.svg" alt="" width="48" height="48"> | [agentic-thesis-kit](https://github.com/mcce-lab/agentic-thesis-kit) | Agent skills and a Claude Code plugin that take a thesis from the first idea to the finished report, in the university's own Word template. |
-| <img src="assets/deck-kit-icon.svg" alt="" width="48" height="48"> | [deck-kit](https://github.com/mcce-lab/deck-kit) | An offline HTML presentation kit and repository template: slides as HTML, a synced presenter view, and one file that runs with the network off. |
+<p>
+  <a href="https://github.com/mcce-lab/mcce"><img src="assets/project-mcce.svg" alt="mcce, the program's website: course files, past exams, the plan of study, GPA and tuition calculators, and a PDF editor" width="760"></a>
+  <br>
+  <a href="https://github.com/mcce-lab/agentic-thesis-kit"><img src="assets/project-agentic-thesis-kit.svg" alt="agentic-thesis-kit, a Claude Code plugin: agent skills that take a thesis from the first idea to the finished report in Word" width="760"></a>
+  <br>
+  <a href="https://github.com/mcce-lab/deck-kit"><img src="assets/project-deck-kit.svg" alt="deck-kit, a repository template: slides as HTML, a synced presenter view, and one file that runs with the network off" width="760"></a>
+</p>
+
+The site is live at [mcce.khaledsaeed.tech](https://mcce.khaledsaeed.tech).
 
 ## Course files
 
