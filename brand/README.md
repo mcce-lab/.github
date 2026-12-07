@@ -24,6 +24,41 @@ Every project in the organization has an icon from one family. Every member keep
 3. If the project needs a corner mark, keep it inside `364 56` to `456 148`, top right, and fill it with one palette colour.
 4. Check it at 16 and 32 pixels next to the other members. The hub's outline is what tells them apart at that size, so pick a shape whose outline differs from the others.
 5. Add a row to the table above and to the brand README in each repository.
+6. Open the new repository's README with the header below.
+
+## README header
+
+Every repository opens its README the same way, centred, in this order:
+
+1. The repository's icon, 144 px.
+2. The repository name exactly as GitHub shows it, as the only `h1`.
+3. One sentence on what it is.
+4. One row of three to six links, separated by `·`. The main action comes first, in bold: open
+   the site, use the template, install.
+5. `<sub>Part of <a href="https://github.com/mcce-lab">MCCE Lab</a></sub>`.
+
+No badges. A picture, when the repository has one, comes right after the header and carries no
+title or name of its own, since the header already says it.
+
+```html
+<p align="center">
+  <img src="path/to/icon.svg" alt="What the icon shows" width="144" height="144">
+</p>
+
+<h1 align="center">repo-name</h1>
+
+<p align="center">
+  One sentence on what it is.
+</p>
+
+<p align="center">
+  <a href="..."><b>Main action</b></a> ·
+  <a href="...">Second link</a> ·
+  <a href="...">Third link</a>
+</p>
+
+<p align="center"><sub>Part of <a href="https://github.com/mcce-lab">MCCE Lab</a></sub></p>
+```
 
 ## Files
 
