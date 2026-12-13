@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="assets/org-icon.svg" alt="The MCCE icon: an orange square joined to four coloured nodes" width="144" height="144">
+  <a href="https://mcce.khaledsaeed.tech">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/lab-mascot.png">
+      <img src="assets/lab-mascot.svg" alt="The MCCE robot peeking over the MCCE Lab icon. Open the MCCE website." width="360">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">MCCE Lab</h1>

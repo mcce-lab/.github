@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="212" viewBox="-367 -8 1280 754" fill="none" stroke="#171310" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+  <title>The MCCE robot holding the MCCE Lab icon</title>
+  <style>
+  .trace { stroke: #827c74; }
+  @media (prefers-reduced-motion: no-preference) {
+    .blink { animation: blink 6s ease-in-out infinite; }
+    .pupil { animation: glance 12s ease-in-out infinite; }
+  }
+  @keyframes blink {
+    0%, 67%, 71%, 100% { transform: scaleY(1); }
+    69% { transform: scaleY(.06); }
+  }
+  @keyframes glance {
+    0%, 18%, 30%, 66%, 78%, 100% { transform: translate(0, 0); }
+    20%, 28% { transform: translate(-9px, 5px); }
+    68%, 76% { transform: translate(9px, 5px); }
+  }
+</style>
+  <defs>
+    <g id="circuit" class="trace" stroke-width="7">
+      <path d="M36 443H-51L-119 375H-232M31 475H-307M24 507H-57L-124 574H-183"/>
+      <circle cx="-307" cy="475" r="12" fill="#fff7e8"/>
+    </g>
+  </defs>
+  <use href="#circuit"/>
+  <use href="#circuit" transform="translate(546 0) scale(-1 1)"/>
+  <g stroke-width="8">
+    <rect x="-258" y="352" width="46" height="46" rx="9" fill="#c4a1ff"/>
+    <rect x="-205" y="551" width="46" height="46" rx="9" fill="#01ffcc"/>
+    <rect x="758" y="352" width="46" height="46" rx="9" fill="#ffdc58"/>
+    <rect x="705" y="551" width="46" height="46" rx="9" fill="#e63946"/>
+  </g>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#ffc03f"/>
+      <stop offset=".54" stop-color="#ff9f1c"/>
+      <stop offset="1" stop-color="#ff8b0d"/>
+    </linearGradient>
+    <path d="M0 -25Q4 -4 21 0Q4 4 0 25Q-4 4 -21 0Q-4 -4 0 -25Z" fill="#ffdc58" id="spark"/>
+    <g id="eye">
+      <circle cy="5" fill="#9e470e" r="62"/>
+      <circle fill="#403c38" r="61"/>
+      <path d="M-52 -12A53 53 0 0 1 30 -44" fill="none" stroke="#81786c" stroke-width="5"/>
+      <circle fill="#ffe6b5" r="50"/>
+      <g class="blink">
+        <circle cy="3" fill="#fffdf4" r="45" stroke="none"/>
+        <g class="pupil">
+          <circle fill="#1a1815" r="30"/>
+          <path d="M-21 11Q0 37 21 11Q3 22 -21 11" fill="#01ffcc" stroke="none"/>
+          <circle cx="-10" cy="-11" fill="white" r="10" stroke="none"/>
+          <circle cx="8" cy="-3" fill="white" r="4" stroke="none"/>
+        </g>
+      </g>
+      <path d="M-36 -26Q-25 -43 -9 -44" fill="none" stroke="white" stroke-width="5"/>
+    </g>
+    <g id="hand" transform="translate(0 -11)">
+      <path d="M97 319Q90 282 119 280H148Q173 282 166 318Z" fill="#ff9f1c"/>
+      <rect fill="#ffe3a4" height="44" rx="13" width="29" x="88" y="303"/>
+      <rect fill="#ffe3a4" height="54" rx="13" width="29" x="116" y="299"/>
+      <rect fill="#ffc769" height="42" rx="13" width="29" x="144" y="305"/>
+      <path d="M98 313v9m28 -12v11m28 -7v8" stroke="white" stroke-width="4"/>
+    </g>
+  </defs>
+  <use href="#spark" transform="translate(60 143) rotate(-10)"/>
+  <use href="#spark" transform="translate(466 68) scale(.8)"/>
+  <path d="M91 76 65 60M111 58 98 30" stroke="#ff9f1c" stroke-width="8"/>
+  <g>
+    <g transform="rotate(-4 274 148)">
+      <path d="M276 68Q273 35 233 28" fill="none" stroke-width="11"/>
+      <path d="M276 68Q273 35 233 28" fill="none" stroke="#ada398" stroke-width="3"/>
+      <circle cx="227" cy="26" fill="#e63946" r="16"/>
+      <circle cx="222" cy="21" fill="white" r="5" stroke="none"/>
+      <path d="M249 73V58Q249 51 258 51H293Q299 51 299 58V73" fill="#403a36"/>
+      <rect fill="#49433d" height="73" rx="20" width="55" x="107" y="116"/>
+      <path d="M116 135V167" stroke="#b3a799"/>
+      <rect fill="#dd6710" height="178" rx="58" stroke-width="6" width="283" x="132" y="64"/>
+      <rect fill="url(#shell)" height="170" rx="54" width="268" x="132" y="64"/>
+      <path d="M145 112Q148 76 188 75H340" fill="none" stroke="#ffdf88" stroke-width="9"/>
+      <path d="M141 178Q142 222 182 226H348Q380 226 389 194" fill="none" stroke="#e57510" stroke-width="7"/>
+      <rect fill="#49433d" height="70" rx="16" width="41" x="396" y="118"/>
+      <rect fill="#ffdc58" height="70" rx="14" width="30" x="411" y="118"/>
+      <path d="M424 137V167" stroke-width="7"/>
+      <path d="M214 142H302" stroke-width="28"/>
+      <use href="#eye" x="198" y="148"/>
+      <use href="#eye" x="331" y="148"/>
+      <path d="M246 202Q264 222 282 202" fill="none" stroke-width="7"/>
+      <path d="M160 205l-4 6m14 -3 -4 6m195 -6 -4 6m14 -9 -4 6" stroke="#e63946" stroke-width="5"/>
+      <path d="M373 88l7 7m0 -7 -7 7" stroke-width="3"/>
+    </g>
+  </g>
+  <g transform="translate(17 219)">
+    <rect fill="#fff7e8" height="480" rx="70" stroke="#1a1815" stroke-width="18" width="480" x="16" y="16"/>
+    <g stroke="#1a1815" stroke-linecap="square" stroke-width="16">
+      <line x1="256" x2="256" y1="256" y2="106"/>
+      <line x1="256" x2="406" y1="256" y2="256"/>
+      <line x1="256" x2="256" y1="256" y2="406"/>
+      <line x1="256" x2="106" y1="256" y2="256"/>
+    </g>
+    <rect fill="#e63946" height="70" rx="14" stroke="#1a1815" stroke-width="12" width="70" x="221" y="71"/>
+    <rect fill="#ffdc58" height="70" rx="14" stroke="#1a1815" stroke-width="12" width="70" x="371" y="221"/>
+    <rect fill="#01ffcc" height="70" rx="14" stroke="#1a1815" stroke-width="12" width="70" x="221" y="371"/>
+    <rect fill="#c4a1ff" height="70" rx="14" stroke="#1a1815" stroke-width="12" width="70" x="71" y="221"/>
+    <rect fill="#ff9f1c" height="100" rx="18" stroke="#1a1815" stroke-width="14" width="100" x="206" y="206"/>
+  </g>
+  <g transform="translate(0 -75)">
+    <use href="#hand"/>
+  </g>
+  <g transform="translate(546 -75) scale(-1 1)">
+    <use href="#hand"/>
+  </g>
+</svg>
